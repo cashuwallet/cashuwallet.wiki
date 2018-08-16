@@ -12,7 +12,7 @@ Here is a list of public testnet faucets:
 * Litecoin http://testnet.litecointools.com/
 * Monero https://dis.gratis/
 * Nano https://beta.nano.org/faucet/
-* Neo http://faucet.cityofzion.io/
+* Neo https://neo.org/Testnet/Create
 * Qtum http://testnet-faucet.qtum.info/
 * Ripple https://developers.ripple.com/xrp-test-net-faucet.html
 * Stellar https://www.stellar.org/laboratory/#account-creator?network=test
